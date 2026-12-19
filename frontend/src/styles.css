@@ -5,7 +5,8 @@ main { max-width: 560px; margin: 0 auto; padding: 12px 12px 100px; }
 .top { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 5; }
 .top nav { display: flex; gap: 10px; align-items: center; }
 .top a, .top .link { color: #fff; text-decoration: none; }
-.brand { font-weight: 700; font-size: 18px; }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; }
+.brand-logo { width: 38px; height: 38px; border-radius: 8px; background: #fff; object-fit: contain; }
 .language-control { display: inline-flex; align-items: center; gap: 5px; height: 34px; padding: 0 7px 0 9px; border: 1px solid rgb(255 255 255 / 30%); border-radius: 18px; background: rgb(255 255 255 / 9%); }
 .language-control span { font-size: 15px; line-height: 1; }
 .language-control select { min-width: 82px; border: 0; outline: 0; background: transparent; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; }

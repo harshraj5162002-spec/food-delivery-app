@@ -16,7 +16,10 @@ export default function App() {
   return (
     <>
       <header className="top">
-        <Link to="/" className="brand">{t('app')}</Link>
+        <Link to="/" className="brand" aria-label={t('app')}>
+          <img src="/logo.jpeg" alt="" className="brand-logo" />
+          <span>{t('app')}</span>
+        </Link>
         <nav>
           {user && ['restaurant', 'admin'].includes(user.role) && <Link to="/dashboard">{t('dashboard')}</Link>}
           {user?.role === 'customer' && <Link to="/khata">{t('khataTab')}</Link>}
