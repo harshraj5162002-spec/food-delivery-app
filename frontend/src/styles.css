@@ -3,9 +3,13 @@
 body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: var(--bg); color: var(--ink); }
 main { max-width: 560px; margin: 0 auto; padding: 12px 12px 100px; }
 .top { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 5; }
-.top nav { display: flex; gap: 14px; align-items: center; }
+.top nav { display: flex; gap: 10px; align-items: center; }
 .top a, .top .link { color: #fff; text-decoration: none; }
 .brand { font-weight: 700; font-size: 18px; }
+.language-control { display: inline-flex; align-items: center; gap: 5px; height: 34px; padding: 0 7px 0 9px; border: 1px solid rgb(255 255 255 / 30%); border-radius: 18px; background: rgb(255 255 255 / 9%); }
+.language-control span { font-size: 15px; line-height: 1; }
+.language-control select { min-width: 82px; border: 0; outline: 0; background: transparent; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; }
+.language-control select option { background: #fff; color: var(--ink); }
 h2 { margin: 14px 0 8px; } h3 { margin: 16px 0 6px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 8px 0; display: block; color: inherit; text-decoration: none; }
 .shop, .item, .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }

@@ -24,7 +24,17 @@ export default function App() {
           {user
             ? <button className="link" onClick={() => { logout(); nav('/'); }}>{t('logout')}</button>
             : <Link to="/login">{t('login')}</Link>}
-          <button className="link" onClick={() => setLang(lang === 'hi' ? 'en' : 'hi')}>{lang === 'hi' ? 'EN' : 'हिं'}</button>
+          <label className="language-control" title={lang === 'hi' ? 'भाषा बदलें' : 'Change language'}>
+            <span aria-hidden="true">🌐</span>
+            <select
+              value={lang}
+              aria-label={lang === 'hi' ? 'भाषा चुनें' : 'Choose language'}
+              onChange={(e) => setLang(e.target.value)}
+            >
+              <option value="hi">हिन्दी</option>
+              <option value="en">English</option>
+            </select>
+          </label>
         </nav>
       </header>
       <main>
